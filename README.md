@@ -1,7 +1,7 @@
 # 🛰️ SuperSvc: Advanced Supervisord Orchestrator for Windows
 **Version: v2.3.0**
 
-**SuperSvc** is a production-grade PowerShell orchestrator designed to bridge the architectural gaps when running [supervisor-win](https://github.com/alex9704/supervisor-win) on Windows. It provides a robust command-line interface (`svc`), environmental shims, and lifecycle management for complex service topologies.
+**SuperSvc** is a production-grade PowerShell orchestrator designed to bridge the architectural gaps when running [supervisor-win](https://github.com/alexsilva/supervisor) on Windows. It provides a robust command-line interface (`svc`), environmental shims, and lifecycle management for complex service topologies.
 
 ---
 
