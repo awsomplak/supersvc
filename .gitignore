@@ -1,0 +1,12 @@
+# Binaries and Shims
+env.exe
+env.bat
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Supervisor artifacts
+tmp/
+*.log
+*.pid
